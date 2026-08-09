@@ -1,19 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url>
-<loc>http://39.105.166.2:8000/</loc>
+<loc>https://superkobexf.github.io/</loc>
 <lastmod>2026-07-23T16:58:24.698Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>1</priority>
 </url>
 <url>
-<loc>http://39.105.166.2:8000/capabilities</loc>
+<loc>https://superkobexf.github.io/capabilities</loc>
 <lastmod>2026-07-23T16:58:24.698Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
-<loc>http://39.105.166.2:8000/papers</loc>
+<loc>https://superkobexf.github.io/papers</loc>
 <lastmod>2026-07-23T16:58:24.698Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
